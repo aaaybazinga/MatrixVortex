@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatrixVortex | The Ultimate Educational Gaming Universe</title>
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --text-color: #c5c6c7;
+            --primary: #45f3ff;
+            --secondary: #ff007f;
+            --card-bg: #1f2833;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 80vh;
+            padding: 2rem;
+            background: radial-gradient(circle at center, #1f2833 0%, #0b0c10 100%);
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(rgba(69, 243, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(69, 243, 255, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+            pointer-events: none;
+        }
+
+        .logo {
+            font-size: 3.5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #fff;
+            text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .logo span {
+            color: var(--secondary);
+            text-shadow: 0 0 10px var(--secondary);
+        }
+
+        .tagline {
+            font-size: 1.4rem;
+            max-width: 600px;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .cta-btn {
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: #fff;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(69, 243, 255, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255, 0, 127, 0.6);
+        }
+
+        /* Subjects Section */
+        .subjects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(69, 243, 255, 0.1);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: border 0.3s, transform 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(197, 198, 199, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1 class="logo">Matrix<span>Vortex</span></h1>
+        <p class="tagline">Enter the ultimate sci-fi gaming universe where screen time turns into deep, high-energy learning for kids.</p>
+        <button class="cta-btn" onclick="alert('Welcome Player One! The vortex is loading...')">Enter The Vortex</button>
+    </section>
+
+    <section class="subjects">
+        <div class="card">
+            <div class="card-icon">📐</div>
+            <h3>Quantum Math</h3>
+            <p>Crack logic codes, smash equations, and manipulate dimensions to conquer math challenges.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🧬</div>
+            <h3>Bio-Science Labs</h3>
+            <p>Trigger chemical reactions, explore the cosmos, and unlock hidden laws of physics.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>Word Ciphers</h3>
+            <p>Solve spelling mysteries, decode syntax puzzles, and build powerful grammar shield weapons.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MatrixVortex. Level Up Your Mind.</p>
+    </footer>
+
+</body>
+</html>
